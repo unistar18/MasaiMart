@@ -11,8 +11,7 @@
                     <nav>
                         <ul class="breadcrumb">
                             <li>
-                                <a href="{% url 'core:home' %}" style="color: #61BEC3"><i class="fa fa-home"
-                                                                                          aria-hidden="true"></i></a>
+                                <a href="{% url 'core:home' %}" style="color: #61BEC3"><i class="fa fa-home" aria-hidden="true"></i></a>
                             </li>
                             <li>
                                 <span>وبلاگ</span>
@@ -92,7 +91,7 @@
                                 <div class="widget_blog_groups">
                                     <ul class="widget_blog_posts">
                                         {% for category in categories %}
-                                            <li><a class="widget_blog_title_link" href="#">{{ category.title }}</a></li>
+                                            <li><a class="widget_blog_title_link" href="{% url 'blog:article_category' category.slug %}">{{ category.title }}</a></li>
                                         {% endfor %}
                                     </ul>
                                 </div>
