@@ -1,129 +1,127 @@
-# 🌐 **پروژه فروشگاهی `MasaiShop` با جنگو**
+# 🌐 **E-commerce Project `MasaiMart` with Django**
 
 ![home page image](screenshot.jpeg "home page")
 
-## 📋 توضیحات
-این پروژه یک فروشگاه حرفه‌ای و کامل است که با استفاده از فریم‌ورک Django توسعه داده شده است. هدف این پروژه ارائه یک پلتفرم فروشگاه اینترنتی کامل و جذاب برای کاربران است تا کاربران را با تجربه‌ای منحصربه‌فرد از خرید آنلاین روبرو کند.
+## 📋 Description
 
-## 🚀 ویژگی ها
+This project is a professional and complete e-commerce platform developed using the Django framework. The goal of this project is to provide a complete and attractive online shopping platform for users to experience a unique online shopping experience.
 
-`صفحات اولیه`
-- <b>صفحه اصلی: </b>نمایش محصولات محبوب، آخرین محصولات، محصولات تخفیف خورده، محصولات پرفروش، دسته بندی ها، آخرین مقالات، برند های محبوب و بنر های مختلف
-- <b>صفحه تماس با ما: </b>امکان ثبت پیام برای مدیر
-- <b>صفحه درباره ما: </b>نمایش اطلاعات مربوط به فروشگاه مَسای
+## 🚀 Features
 
-`صفحات مربوط به محصولات`
-- <b>صفحه محصولات: </b>نمایش تمام محصولات با صفحه بندی اصولی و سیستم فیلتر حرفه‌ای
-- <b>صفحه برند محصولات: </b>نمایش محصولات مربوط به برند انتخاب شده با صفحه بندی اصولی و سیستم فیلتر حرفه‌ای
-- <b>صفحه دسته بندی محصولات: </b>نمایش محصولات مربوط به دسته بندی انتخاب شده با صفحه بندی اصولی و سیستم فیلتر حرفه‌ای
-- <b>صفحه محصولات تخفیف خورده: </b>نمایش محصولات تخفیف خورده با صفحه بندی اصولی و سیستم فیلتر حرفه‌ای
-- <b>صفحه جزئیات محصول: </b>نمایش کامل جزئیات محصول با سیستم کامنت و اسلایدر تصاویر محصول و ...
-- <b>جستجو محصولات: </b>قابلیت جستجوی محصولات براساس عنوان محصول و نمایش نتیجه سرچ با صفحه بندی اصولی و سیستم فیلتر حرفه‌ای
+`Main Pages`
+- <b>Home Page: </b>Display popular products, latest products, discounted products, best-selling products, categories, latest articles, popular brands, and various banners
+- <b>Contact Us Page: </b>Ability to send messages to the administrator
+- <b>About Us Page: </b>Display information about Masai shop
 
-`صفحات مربوط به خرید`
-- <b>صفحه سبد خرید: </b>نمایش محصولات اضافه شده و امکان بروزرسانی و حذف محصولات و اعمال کد تخفیف
-- <b>صفحه انتخاب آدرس و روش پرداخت: </b>امکان انتخاب آدرس و روش پرداخت برای محصولات در سبد
-- <b>صفحه پایان خرید: </b>نمایش پیام موفقیت پرداخت و کد سفارش
+`Product Pages`
+- <b>Products Page: </b>Display all products with proper pagination and professional filtering system
+- <b>Brand Products Page: </b>Display products related to the selected brand with proper pagination and professional filtering system
+- <b>Category Products Page: </b>Display products related to the selected category with proper pagination and professional filtering system
+- <b>Discounted Products Page: </b>Display discounted products with proper pagination and professional filtering system
+- <b>Product Details Page: </b>Display complete product details with comment system and product image slider and more...
+- <b>Product Search: </b>Ability to search products based on product title and display search results with proper pagination and professional filtering system
 
-`صفحات مربوط به مقالات`
-- <b>صفحه لیست مقالات: </b>نمایش لیست مقالات با صفحه بندی اصولی
-- <b>صفحه جزئیات مقاله: </b>نمایش جزئیات مقاله و آخرین مقالات
+`Shopping Pages`
+- <b>Shopping Cart Page: </b>Display added products and ability to update and remove products and apply discount codes
+- <b>Address and Payment Method Selection Page: </b>Ability to select address and payment method for products in cart
+- <b>Order Completion Page: </b>Display payment success message and order code
 
-`صفحات مربوط به ورود و ثبت نام`
-- <b>سیستم ورود برای کاربران: </b>امکان ورود کاربران
-- <b>سیستم ثبت نام برای کاربران: </b>امکان ثبت نام کاربران
+`Article Pages`
+- <b>Articles List Page: </b>Display list of articles with proper pagination
+- <b>Article Details Page: </b>Display article details and latest articles
 
-`صفحات پنل کاربری`
-- <b>صفحه اصلی: </b>نمایش آمار حساب کاربری، سفارشات اخیر، محصولات محبوب
-- <b>صفحه سفارشات: </b>نمایش تمام سفارشات با صفحه بندی اصولی
-- <b>صفحه جزئیات سفارش: </b>نمایش جزئیات سفارش
-- <b>صفحه سفارشات تحویل داده شده: </b>نمایش تمام سفارشات تحویل داده شده با صفحه بندی اصولی
-- <b>صفحه سفارشات در سبد: </b>نمایش تمام سفارشات موجود در سبد با صفحه بندی اصولی و امکان حذف از سبد
-- <b>صفحه سفارشات لغو شده: </b>نمایش تمام سفارشات لغو شده با صفحه بندی اصولی
-- <b>صفحه لغو سفازش: </b>امکان لغو سفارش تا 48 ساعت پس از ثبت سفارش
-- <b>صفحه محصولات مورد علاقه: </b>نمایش محصولات مورد علاقه با صفحه بندی اصولی و امکان حذف از لیست
-- <b>صفحه آدرس های من: </b>نمایش آدرس های کاربر با صفحه بندی اصولی و امکان اضافه کردن آدرس جدید و حذف آدرس و تنظیم آدرس به عنوان پیش‌فرض
-- <b>صفحه اعلان ها: </b>نمایش اعلان ها و حذف خودکار با زمان تنظیم شده توسط مدیر یا ادمین
-- <b>صفحه پروفایل: </b>نمایش پروفایل کاربر
-- <b>صفحه ویرایش پروفایل: </b>امکان ویرایش پروفایل برای کاربر
-- <b>صفحه تغییر رمز عبور: </b>امکان تغییر رمز عبور
+`Login and Registration Pages`
+- <b>User Login System: </b>Ability for users to log in
+- <b>User Registration System: </b>Ability for users to register
 
-## 🛠️ نصب و راه اندازی
-برای نصب و راه‌اندازی این پروژه، مراحل زیر را دنبال کنید:
+`User Dashboard Pages`
+- <b>Main Page: </b>Display account statistics, recent orders, popular products
+- <b>Orders Page: </b>Display all orders with proper pagination
+- <b>Order Details Page: </b>Display order details
+- <b>Delivered Orders Page: </b>Display all delivered orders with proper pagination
+- <b>Orders in Cart Page: </b>Display all orders in cart with proper pagination and ability to remove from cart
+- <b>Cancelled Orders Page: </b>Display all cancelled orders with proper pagination
+- <b>Cancel Order Page: </b>Ability to cancel order up to 48 hours after order placement
+- <b>Wishlist Page: </b>Display wishlist products with proper pagination and ability to remove from list
+- <b>My Addresses Page: </b>Display user addresses with proper pagination and ability to add new address, delete address, and set address as default
+- <b>Notifications Page: </b>Display notifications and automatic deletion with time set by administrator or admin
+- <b>Profile Page: </b>Display user profile
+- <b>Edit Profile Page: </b>Ability for users to edit their profile
+- <b>Change Password Page: </b>Ability to change password
 
-1. **کلون کردن مخزن:**
+## 🛠️ Installation and Setup
+
+To install and set up this project, follow the steps below:
+
+1. **Clone the repository:**
 
 ```bash
-git clone https://github.com/arvinmaroufi/MasaiShop.git
-cd repo
+git clone https://github.com/sh1n3sh1n3/MasaiMart.git
+cd MasaiMart
 ```
 
-2. **ایجاد محیط مجازی (اختیاری):**
+2. **Create virtual environment (optional):**
 
 ```bash
 python -m venv venv
-source venv/bin/activate  # برای سیستم‌های Unix/Mac
-venv\Scripts\activate  # برای ویندوز
+source venv/bin/activate  # For Unix/Mac systems
+venv\Scripts\activate  # For Windows
 ```
 
-3. **نصب وابستگی‌ها:**
-   
+3. **Install dependencies:**
+
 ```bash
 pip install -r requirements.txt
 ```
 
-4. **اجرای migrations:**
+4. **Run migrations:**
 
 ```bash
 python manage.py migrate
 ```
 
-5. **اجرای سرور:**
+5. **Run server:**
 
 ```bash
 python manage.py runserver
 ```
 
-6. **دسترسی به وب‌سایت:**
-   در مرورگر خود به آدرس http://127.0.0.1:8000/ بروید.
+6. **Access the website:**
+   Navigate to http://127.0.0.1:8000/ in your browser.
 
-## ✅ استفاده
+## ✅ Usage
 
-پس از راه‌اندازی، می‌توانید پروژه رو مشاهده کنید و لذت ببرید.
+After setup, you can view and enjoy the project.
 
-## 🎯 مشارکت
+## 🎯 Contributing
 
-اگر تمایل به مشارکت در این پروژه دارید، لطفاً مراحل زیر را دنبال کنید:
+If you would like to contribute to this project, please follow these steps:
 
-1. یک فورک از مخزن ایجاد کنید.
-2. تغییرات خود را اعمال کنید.
-3. یک Pull Request ارسال کنید.
+1. Create a fork of the repository.
+2. Apply your changes.
+3. Submit a Pull Request.
 
-## 🧾 مجوز
+## 🧾 License
 
-این پروژه تحت مجوز MIT منتشر شده است.
+This project is published under the MIT License.
 
-## 💻 برنامه نویس
+## 💻 Developer
 
-**آروین معروفی** - [لینک پروفایل گیت‌هاب](https://github.com/arvinmaroufi)
+**sh1n3sh1n3** - [GitHub Profile Link](https://github.com/sh1n3sh1n3)
 
-## 💬 ارتباط با ما
+## 💬 Contact Us
 
-اگر سوالی دارید یا نیاز به کمک بیشتری دارید، لطفاً با ما تماس بگیرید:
+If you have any questions or need more help, please contact us:
 
-- **ایمیل**: [arvinmaroufi.dev@gmail.com](mailto:arvinmaroufi.dev@gmail.com)
-- **گیت‌هاب**: [arvinmaroufi](https://github.com/arvinmaroufi/arvinmaroufi/issues)
-- **اینستاگرام**: [arvinmaroufi.ir](https://instagram.com/arvinmaroufi.ir)
-- **تلگرام**: [arvin_maroufi](https://t.me/arvin_maroufi)
+- **Email**: [sh1n3sh1n3.03@gmail.com](mailto:sh1n3sh1n3.03@gmail.com)
+- **GitHub**: [sh1n3sh1n3](https://github.com/sh1n3sh1n3)
 
-ما خوشحال می‌شویم که از شما بشنویم 🙏
+We would be happy to hear from you 🙏
 
-## ❤️ حمایت از ما
+## ❤️ Support Us
 
-اگر از کار ما لذت می‌برید و می‌خواهید از ما حمایت کنید، لطفاً ما را در شبکه‌های اجتماعی دنبال کنید:
+If you enjoy our work and want to support us, please follow us on social networks:
 
-- **گیت‌هاب**: [arvinmaroufi](https://github.com/arvinmaroufi)
-- **اینستاگرام**: [arvinmaroufi.ir](https://instagram.com/arvinmaroufi.ir)
-- **تلگرام**: [arvinmaroufi_ir](https://t.me/arvinmaroufi_ir)
+- **GitHub**: [sh1n3sh1n3](https://github.com/sh1n3sh1n3)
 
-از حمایت شما سپاسگزاریم 🙏
+Thank you for your support 🙏
