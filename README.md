@@ -93,35 +93,14 @@ python manage.py runserver
 
 After setup, you can view and enjoy the project.
 
-## 🎯 Contributing
-
-If you would like to contribute to this project, please follow these steps:
-
-1. Create a fork of the repository.
-2. Apply your changes.
-3. Submit a Pull Request.
-
-## 🧾 License
-
-This project is published under the MIT License.
-
 ## 💻 Developer
 
-**sh1n3sh1n3** - [GitHub Profile Link](https://github.com/sh1n3sh1n3)
+**unistar18** - [GitHub Profile Link](https://github.com/unistar18)
 
 ## 💬 Contact Us
 
 If you have any questions or need more help, please contact us:
-
-- **Email**: [sh1n3sh1n3.03@gmail.com](mailto:sh1n3sh1n3.03@gmail.com)
-- **GitHub**: [sh1n3sh1n3](https://github.com/sh1n3sh1n3)
+- **GitHub**: [unistar18](https://github.com/unistar18)
 
 We would be happy to hear from you 🙏
 
-## ❤️ Support Us
-
-If you enjoy our work and want to support us, please follow us on social networks:
-
-- **GitHub**: [sh1n3sh1n3](https://github.com/sh1n3sh1n3)
-
-Thank you for your support 🙏
